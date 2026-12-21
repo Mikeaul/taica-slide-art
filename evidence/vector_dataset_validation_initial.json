@@ -1,0 +1,25 @@
+{
+  "valid": false,
+  "splits": {
+    "train": {
+      "samples": 8000,
+      "subjects": 20,
+      "unique_seeds": 8000
+    },
+    "validation": {
+      "samples": 1600,
+      "subjects": 20,
+      "unique_seeds": 1600
+    },
+    "test": {
+      "samples": 1600,
+      "subjects": 20,
+      "unique_seeds": 1600
+    }
+  },
+  "errors": [
+    "train: invalid coordinates"
+  ],
+  "subjects": 20,
+  "unique_seeds": 11200
+}

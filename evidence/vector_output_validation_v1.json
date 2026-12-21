@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "prompt": "藍色 相機 均衡分布",
+      "preset": "透明圖示 1024 × 1024",
+      "png": "outputs/vector/20261220_221549_42_ed4328c9.png",
+      "svg": "outputs/vector/20261220_221549_42_ed4328c9.svg",
+      "metadata": "outputs/vector/20261220_221549_42_ed4328c9.json",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "dpi": null,
+      "foreground_bbox": [
+        270,
+        294,
+        769,
+        690
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ],
+      "svg_allowed_tags_only": true,
+      "seed": 42
+    },
+    {
+      "prompt": "藍色 相機 右側留白",
+      "preset": "簡報橫式 1920 × 1080",
+      "png": "outputs/vector/20261220_221549_42_8d3d8584.png",
+      "svg": "outputs/vector/20261220_221549_42_8d3d8584.svg",
+      "metadata": "outputs/vector/20261220_221549_42_8d3d8584.json",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "dpi": null,
+      "foreground_bbox": [
+        263,
+        311,
+        789,
+        728
+      ],
+      "preview_size": [
+        1024,
+        576
+      ],
+      "svg_allowed_tags_only": true,
+      "seed": 42
+    },
+    {
+      "prompt": "橘色 禮物 左側留白",
+      "preset": "海報直式 1080 × 1920",
+      "png": "outputs/vector/20261220_221549_42_f519a684.png",
+      "svg": "outputs/vector/20261220_221549_42_f519a684.svg",
+      "metadata": "outputs/vector/20261220_221549_42_f519a684.json",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "dpi": null,
+      "foreground_bbox": [
+        627,
+        806,
+        960,
+        1112
+      ],
+      "preview_size": [
+        576,
+        1024
+      ],
+      "svg_allowed_tags_only": true,
+      "seed": 42
+    },
+    {
+      "prompt": "綠色 盆栽 右側留白",
+      "preset": "A4 直式 2480 × 3508（300 DPI）",
+      "png": "outputs/vector/20261220_221549_42_8992b647.png",
+      "svg": "outputs/vector/20261220_221549_42_8992b647.svg",
+      "metadata": "outputs/vector/20261220_221549_42_8992b647.json",
+      "size": [
+        2480,
+        3508
+      ],
+      "mode": "RGB",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "foreground_bbox": [
+        392,
+        1334,
+        966,
+        2106
+      ],
+      "preview_size": [
+        724,
+        1024
+      ],
+      "svg_allowed_tags_only": true,
+      "seed": 42
+    }
+  ],
+  "scope": "Checks output structure, transparency, pixel size, DPI metadata and blank-side geometry; not artistic quality or physical printer calibration."
+}

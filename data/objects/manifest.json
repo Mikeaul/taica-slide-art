@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "description": "Project-generated simple cup, book, and potted plant icons",
+  "source": "original procedural drawings by scripts/create_object_dataset.py",
+  "pillow_version": "11.3.0",
+  "image_size": 64,
+  "base_seed": 32000000,
+  "condition_combinations": 27,
+  "samples_per_condition": {
+    "train": 210,
+    "validation": 45,
+    "test": 45
+  },
+  "splits": {
+    "train": {
+      "images": 5670,
+      "metadata": "train/metadata.jsonl"
+    },
+    "validation": {
+      "images": 1215,
+      "metadata": "validation/metadata.jsonl"
+    },
+    "test": {
+      "images": 1215,
+      "metadata": "test/metadata.jsonl"
+    }
+  }
+}

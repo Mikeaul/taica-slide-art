@@ -1,0 +1,24 @@
+{
+  "mode": "自製小模型（從零訓練）",
+  "original_prompt": "藍色 圓形 右側留白",
+  "model_prompt": "藍色 圓形 右側留白",
+  "seed": 406703966,
+  "sampling_steps": 30,
+  "guidance_scale": 1.0,
+  "checkpoint": "models\\scratch\\coarse\\checkpoint-010000.pt",
+  "training_step": 10000,
+  "prediction_type": "v_prediction",
+  "device": "cuda",
+  "elapsed_seconds": 0.791,
+  "torch_version": "2.7.1+cu128",
+  "native_image": "20261220_181235_406703966_e0177e6c_64.png",
+  "enlarged_image": "20261220_181235_406703966_e0177e6c_512.png",
+  "native_size": [
+    64,
+    64
+  ],
+  "output_size": [
+    512,
+    512
+  ]
+}

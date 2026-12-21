@@ -1,0 +1,24 @@
+{
+  "mode": "自製小模型（從零訓練）",
+  "original_prompt": "藍色 杯子 右側留白",
+  "model_prompt": "藍色 杯子 右側留白",
+  "seed": 1990071188,
+  "sampling_steps": 30,
+  "guidance_scale": 1.0,
+  "checkpoint": "models\\scratch\\objects\\checkpoint-020000.pt",
+  "training_step": 20000,
+  "prediction_type": "v_prediction",
+  "device": "cuda",
+  "elapsed_seconds": 9.69,
+  "torch_version": "2.7.1+cu128",
+  "native_image": "20261220_190829_1990071188_3045dfcf_64.png",
+  "enlarged_image": "20261220_190829_1990071188_3045dfcf_512.png",
+  "native_size": [
+    64,
+    64
+  ],
+  "output_size": [
+    512,
+    512
+  ]
+}

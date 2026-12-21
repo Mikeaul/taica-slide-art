@@ -1,0 +1,18 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.5.5",
+  "pillow": "11.3.0",
+  "gradio": "5.31.0",
+  "huggingface_hub": "0.36.2",
+  "cuda_available": false,
+  "pip_check": "passed",
+  "vector_interface_tests_passed": 13,
+  "ui_blocks_built": true,
+  "vector_png_size": [
+    1024,
+    1024
+  ],
+  "scope": "Fresh local virtual environment installed from requirements-vector.txt; packages installed over network; local CPU inference tested on this machine."
+}

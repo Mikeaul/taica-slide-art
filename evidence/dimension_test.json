@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "choice": "橫式 768 × 432",
+      "expected": [
+        768,
+        432
+      ],
+      "actual": [
+        768,
+        432
+      ],
+      "passed": true,
+      "image": "outputs/sd/20261220_181327_42_4b6235c8.png",
+      "metadata": "outputs/sd/20261220_181327_42_4b6235c8.json",
+      "elapsed_seconds": 15.079
+    },
+    {
+      "choice": "直式 432 × 768",
+      "expected": [
+        432,
+        768
+      ],
+      "actual": [
+        432,
+        768
+      ],
+      "passed": true,
+      "image": "outputs/sd/20261220_181331_42_8a9080be.png",
+      "metadata": "outputs/sd/20261220_181331_42_8a9080be.json",
+      "elapsed_seconds": 3.15
+    }
+  ]
+}

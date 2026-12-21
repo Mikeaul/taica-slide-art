@@ -1,0 +1,21 @@
+{
+  "data": "data\\scratch",
+  "batch_size": 16,
+  "gradient_accumulation": 1,
+  "additional_data": [
+    "data\\objects"
+  ],
+  "resume": "models\\scratch\\coarse\\checkpoint-010000.pt",
+  "resume_step": 10000,
+  "expanded_vocabulary": true,
+  "optimizer_reset": true,
+  "learning_rate": 0.0001,
+  "seed": 20261220,
+  "mixed_precision": true,
+  "device": "cuda",
+  "prediction_type": "v_prediction",
+  "conditioning_dropout": 0.1,
+  "coarse_weight": 4.0,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "model_parameters": 1322211
+}

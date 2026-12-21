@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#F6F8FC"/>
+<rect x="654.234" y="912.808" width="281.484" height="196.873" rx="23.760" fill="#DA7C36" stroke="#263448" stroke-width="8.164" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="630.833" y="877.106" width="327.258" height="53.412" fill="#FBE9D8" stroke="#263448" stroke-width="8.138" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="768.821" y="877.019" width="56.186" height="232.573" fill="#F3BE56" stroke="none" stroke-width="8.175" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="768.308" y1="930.179" x2="767.911" y2="1104.411" fill="none" stroke="#263448" stroke-width="6.349" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="822.280" y1="929.923" x2="821.115" y2="1103.998" fill="none" stroke="#263448" stroke-width="6.359" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="734.373" cy="844.084" rx="55.004" ry="36.699" fill="#FBE9D8" stroke="#263448" stroke-width="8.196" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="856.173" cy="844.684" rx="54.375" ry="35.905" fill="#FBE9D8" stroke="#263448" stroke-width="8.176" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="797.383" cy="875.169" rx="25.698" ry="28.733" fill="#F3BE56" stroke="#263448" stroke-width="8.276" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "checkpoint": "models\\scratch\\word\\checkpoint-003000.pt",
+  "training_step": 3000,
+  "device": "cuda",
+  "sampling_steps": 50,
+  "guidance_scale": 3.0,
+  "elapsed_seconds": 5.63,
+  "human_quality_assessment": "待人工檢查主色、形狀與留白；不能只依 loss 判定。",
+  "results": [
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 42,
+      "image": "condition1_seed42.png",
+      "elapsed_seconds": 3.709
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 42,
+      "image": "condition2_seed42.png",
+      "elapsed_seconds": 1.187
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 42,
+      "image": "condition3_seed42.png",
+      "elapsed_seconds": 0.718
+    }
+  ]
+}

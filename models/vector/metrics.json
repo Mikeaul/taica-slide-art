@@ -1,0 +1,21 @@
+{
+  "validation": {
+    "loss": 5.67e-05,
+    "kind_accuracy_active": 1.0,
+    "kind_accuracy_all": 1.0,
+    "fill_accuracy_active": 1.0,
+    "stroke_accuracy_active": 1.0,
+    "coordinate_mae": 0.0018082,
+    "width_mae": 0.0001624
+  },
+  "test": {
+    "loss": 5.71e-05,
+    "kind_accuracy_active": 1.0,
+    "kind_accuracy_all": 1.0,
+    "fill_accuracy_active": 1.0,
+    "stroke_accuracy_active": 1.0,
+    "coordinate_mae": 0.0018174,
+    "width_mae": 0.0001649
+  },
+  "interpretation": "These splits contain unseen variations of the same hand-authored subject programs, not unseen object classes."
+}

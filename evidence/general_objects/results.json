@@ -1,0 +1,31 @@
+{
+  "mode": "Stable Diffusion 基礎模型（比較用）",
+  "sampling_steps": 30,
+  "guidance_scale": 7.5,
+  "results": [
+    {
+      "subject": "cup",
+      "prompt": "A white ceramic coffee mug on a wooden table, soft daylight, realistic product photography, no text",
+      "seed": 42,
+      "source_image": "outputs/sd/20261220_185541_42_9cd6a273.png",
+      "source_metadata": "outputs/sd/20261220_185541_42_9cd6a273.json",
+      "elapsed_seconds": 19.441
+    },
+    {
+      "subject": "book",
+      "prompt": "A red hardcover book on a wooden table, soft daylight, realistic product photography, no text",
+      "seed": 43,
+      "source_image": "outputs/sd/20261220_185549_43_08e2ac57.png",
+      "source_metadata": "outputs/sd/20261220_185549_43_08e2ac57.json",
+      "elapsed_seconds": 7.867
+    },
+    {
+      "subject": "plant",
+      "prompt": "A small potted green plant on a clean desk, soft daylight, realistic product photography, no text",
+      "seed": 44,
+      "source_image": "outputs/sd/20261220_185557_44_5cb9c46f.png",
+      "source_metadata": "outputs/sd/20261220_185557_44_5cb9c46f.json",
+      "elapsed_seconds": 7.9
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "sd15": {
+    "repo_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "local_dir": "sd15"
+  },
+  "zh_en": {
+    "repo_id": "Helsinki-NLP/opus-mt-zh-en",
+    "revision": "cf109095479db38d6df799875e34039d4938aaa6",
+    "local_dir": "zh_en"
+  }
+}

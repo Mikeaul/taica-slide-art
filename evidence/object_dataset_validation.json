@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "splits": {
+    "train": {
+      "images_checked": 5670,
+      "conditions": 27
+    },
+    "validation": {
+      "images_checked": 1215,
+      "conditions": 27
+    },
+    "test": {
+      "images_checked": 1215,
+      "conditions": 27
+    }
+  },
+  "errors": [],
+  "unique_images": 8100,
+  "unique_seeds": 8100,
+  "cross_dataset_seed_overlap": 0,
+  "cross_dataset_hash_overlap": 0
+}

@@ -1,0 +1,287 @@
+{
+  "checkpoint": "models\\vector\\final.pt",
+  "training_step": 3000,
+  "description": "Model-generated primitives; human visual inspection required.",
+  "samples": [
+    {
+      "subject": "杯子",
+      "theme": "藍色",
+      "seed": 11,
+      "image": "subject01_seed11.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "書本",
+      "theme": "綠色",
+      "seed": 11,
+      "image": "subject02_seed11.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "盆栽",
+      "theme": "橘色",
+      "seed": 11,
+      "image": "subject03_seed11.png",
+      "primitive_count": 8
+    },
+    {
+      "subject": "電腦",
+      "theme": "紫色",
+      "seed": 11,
+      "image": "subject04_seed11.png",
+      "primitive_count": 4
+    },
+    {
+      "subject": "手機",
+      "theme": "紅色",
+      "seed": 11,
+      "image": "subject05_seed11.png",
+      "primitive_count": 4
+    },
+    {
+      "subject": "燈泡",
+      "theme": "灰色",
+      "seed": 11,
+      "image": "subject06_seed11.png",
+      "primitive_count": 7
+    },
+    {
+      "subject": "鉛筆",
+      "theme": "藍色",
+      "seed": 11,
+      "image": "subject07_seed11.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "相機",
+      "theme": "綠色",
+      "seed": 11,
+      "image": "subject08_seed11.png",
+      "primitive_count": 6
+    },
+    {
+      "subject": "雨傘",
+      "theme": "橘色",
+      "seed": 11,
+      "image": "subject09_seed11.png",
+      "primitive_count": 6
+    },
+    {
+      "subject": "禮物",
+      "theme": "紫色",
+      "seed": 11,
+      "image": "subject10_seed11.png",
+      "primitive_count": 8
+    },
+    {
+      "subject": "時鐘",
+      "theme": "紅色",
+      "seed": 11,
+      "image": "subject11_seed11.png",
+      "primitive_count": 9
+    },
+    {
+      "subject": "信封",
+      "theme": "灰色",
+      "seed": 11,
+      "image": "subject12_seed11.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "音符",
+      "theme": "藍色",
+      "seed": 11,
+      "image": "subject13_seed11.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "愛心",
+      "theme": "綠色",
+      "seed": 11,
+      "image": "subject14_seed11.png",
+      "primitive_count": 4
+    },
+    {
+      "subject": "地球",
+      "theme": "橘色",
+      "seed": 11,
+      "image": "subject15_seed11.png",
+      "primitive_count": 7
+    },
+    {
+      "subject": "雲朵",
+      "theme": "紫色",
+      "seed": 11,
+      "image": "subject16_seed11.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "火箭",
+      "theme": "紅色",
+      "seed": 11,
+      "image": "subject17_seed11.png",
+      "primitive_count": 6
+    },
+    {
+      "subject": "背包",
+      "theme": "灰色",
+      "seed": 11,
+      "image": "subject18_seed11.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "齒輪",
+      "theme": "藍色",
+      "seed": 11,
+      "image": "subject19_seed11.png",
+      "primitive_count": 6
+    },
+    {
+      "subject": "放大鏡",
+      "theme": "綠色",
+      "seed": 11,
+      "image": "subject20_seed11.png",
+      "primitive_count": 3
+    },
+    {
+      "subject": "杯子",
+      "theme": "藍色",
+      "seed": 42,
+      "image": "subject01_seed42.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "書本",
+      "theme": "綠色",
+      "seed": 42,
+      "image": "subject02_seed42.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "盆栽",
+      "theme": "橘色",
+      "seed": 42,
+      "image": "subject03_seed42.png",
+      "primitive_count": 8
+    },
+    {
+      "subject": "電腦",
+      "theme": "紫色",
+      "seed": 42,
+      "image": "subject04_seed42.png",
+      "primitive_count": 4
+    },
+    {
+      "subject": "手機",
+      "theme": "紅色",
+      "seed": 42,
+      "image": "subject05_seed42.png",
+      "primitive_count": 4
+    },
+    {
+      "subject": "燈泡",
+      "theme": "灰色",
+      "seed": 42,
+      "image": "subject06_seed42.png",
+      "primitive_count": 7
+    },
+    {
+      "subject": "鉛筆",
+      "theme": "藍色",
+      "seed": 42,
+      "image": "subject07_seed42.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "相機",
+      "theme": "綠色",
+      "seed": 42,
+      "image": "subject08_seed42.png",
+      "primitive_count": 6
+    },
+    {
+      "subject": "雨傘",
+      "theme": "橘色",
+      "seed": 42,
+      "image": "subject09_seed42.png",
+      "primitive_count": 6
+    },
+    {
+      "subject": "禮物",
+      "theme": "紫色",
+      "seed": 42,
+      "image": "subject10_seed42.png",
+      "primitive_count": 8
+    },
+    {
+      "subject": "時鐘",
+      "theme": "紅色",
+      "seed": 42,
+      "image": "subject11_seed42.png",
+      "primitive_count": 9
+    },
+    {
+      "subject": "信封",
+      "theme": "灰色",
+      "seed": 42,
+      "image": "subject12_seed42.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "音符",
+      "theme": "藍色",
+      "seed": 42,
+      "image": "subject13_seed42.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "愛心",
+      "theme": "綠色",
+      "seed": 42,
+      "image": "subject14_seed42.png",
+      "primitive_count": 4
+    },
+    {
+      "subject": "地球",
+      "theme": "橘色",
+      "seed": 42,
+      "image": "subject15_seed42.png",
+      "primitive_count": 7
+    },
+    {
+      "subject": "雲朵",
+      "theme": "紫色",
+      "seed": 42,
+      "image": "subject16_seed42.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "火箭",
+      "theme": "紅色",
+      "seed": 42,
+      "image": "subject17_seed42.png",
+      "primitive_count": 6
+    },
+    {
+      "subject": "背包",
+      "theme": "灰色",
+      "seed": 42,
+      "image": "subject18_seed42.png",
+      "primitive_count": 5
+    },
+    {
+      "subject": "齒輪",
+      "theme": "藍色",
+      "seed": 42,
+      "image": "subject19_seed42.png",
+      "primitive_count": 6
+    },
+    {
+      "subject": "放大鏡",
+      "theme": "綠色",
+      "seed": 42,
+      "image": "subject20_seed42.png",
+      "primitive_count": 3
+    }
+  ]
+}

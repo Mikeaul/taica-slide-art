@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "description": "Original procedural geometric backgrounds for presentation style LoRA",
+  "source": "scripts/create_dataset.py and scripts/create_lora_dataset.py; project-generated artwork",
+  "image_size": 512,
+  "base_seed": 25000000,
+  "splits": {
+    "train": {
+      "images": 81,
+      "per_condition": 3
+    },
+    "validation": {
+      "images": 27,
+      "per_condition": 1
+    },
+    "test": {
+      "images": 27,
+      "per_condition": 1
+    }
+  }
+}

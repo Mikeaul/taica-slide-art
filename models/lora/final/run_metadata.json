@@ -1,0 +1,84 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-20T09:54:41.391512+00:00",
+  "steps": 400,
+  "resolution": 512,
+  "batch_size": 1,
+  "gradient_accumulation": 1,
+  "learning_rate": 0.0001,
+  "rank": 4,
+  "seed": 42,
+  "mixed_precision": "fp16",
+  "base_model": {
+    "repo_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "local_dir": "sd15"
+  },
+  "dataset": {
+    "format_version": 1,
+    "description": "Original procedural geometric backgrounds for presentation style LoRA",
+    "source": "scripts/create_dataset.py and scripts/create_lora_dataset.py; project-generated artwork",
+    "image_size": 512,
+    "base_seed": 25000000,
+    "splits": {
+      "train": {
+        "images": 81,
+        "per_condition": 3
+      },
+      "validation": {
+        "images": 27,
+        "per_condition": 1
+      },
+      "test": {
+        "images": 27,
+        "per_condition": 1
+      }
+    }
+  },
+  "script_sha256": "dcb3ca6c43c1c79d030e1cf9f1cdff004fdeabead19ec9840fcafc90750cd169",
+  "command": [
+    ".venv/Scripts/python.exe",
+    "scripts/train_text_to_image_lora.py",
+    "--pretrained_model_name_or_path",
+    "models/sd15",
+    "--variant",
+    "fp16",
+    "--train_data_dir",
+    "data/lora/train",
+    "--image_column",
+    "image",
+    "--caption_column",
+    "text",
+    "--output_dir",
+    "models/lora/final",
+    "--cache_dir",
+    ".cache/datasets",
+    "--resolution",
+    "512",
+    "--center_crop",
+    "--train_batch_size",
+    "1",
+    "--gradient_accumulation_steps",
+    "1",
+    "--gradient_checkpointing",
+    "--max_train_steps",
+    "400",
+    "--learning_rate",
+    "1e-4",
+    "--rank",
+    "4",
+    "--checkpointing_steps",
+    "100",
+    "--checkpoints_total_limit",
+    "4",
+    "--seed",
+    "42",
+    "--mixed_precision",
+    "fp16",
+    "--report_to",
+    "tensorboard"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 263.87,
+  "finished_utc": "2026-12-20T09:59:05.265865+00:00"
+}

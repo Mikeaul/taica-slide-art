@@ -1,0 +1,100 @@
+{
+  "checkpoint": "models\\scratch\\main\\checkpoint-003000.pt",
+  "training_step": 3000,
+  "device": "cuda",
+  "sampling_steps": 50,
+  "elapsed_seconds": 6.12,
+  "human_quality_assessment": "待人工檢查主色、形狀與留白；不能只依 loss 判定。",
+  "results": [
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 11,
+      "image": "condition1_seed11.png",
+      "elapsed_seconds": 1.689
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 21,
+      "image": "condition1_seed21.png",
+      "elapsed_seconds": 0.337
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 31,
+      "image": "condition1_seed31.png",
+      "elapsed_seconds": 0.323
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 41,
+      "image": "condition1_seed41.png",
+      "elapsed_seconds": 0.313
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 51,
+      "image": "condition1_seed51.png",
+      "elapsed_seconds": 0.32
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 11,
+      "image": "condition2_seed11.png",
+      "elapsed_seconds": 0.311
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 21,
+      "image": "condition2_seed21.png",
+      "elapsed_seconds": 0.308
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 31,
+      "image": "condition2_seed31.png",
+      "elapsed_seconds": 0.307
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 41,
+      "image": "condition2_seed41.png",
+      "elapsed_seconds": 0.308
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 51,
+      "image": "condition2_seed51.png",
+      "elapsed_seconds": 0.305
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 11,
+      "image": "condition3_seed11.png",
+      "elapsed_seconds": 0.312
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 21,
+      "image": "condition3_seed21.png",
+      "elapsed_seconds": 0.307
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 31,
+      "image": "condition3_seed31.png",
+      "elapsed_seconds": 0.308
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 41,
+      "image": "condition3_seed41.png",
+      "elapsed_seconds": 0.328
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 51,
+      "image": "condition3_seed51.png",
+      "elapsed_seconds": 0.319
+    }
+  ]
+}

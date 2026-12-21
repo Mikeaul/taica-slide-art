@@ -1,0 +1,28 @@
+{
+  "data": "data\\vector",
+  "steps": 3000,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "seed": 20261221,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "parameters": 600272,
+  "initialized_from_pretrained_weights": false,
+  "dataset_splits": {
+    "train": {
+      "samples": 8000,
+      "file": "train.npz",
+      "sha256": "8ed11f7115b2e809fc0172b6ad58c2a367937db0c0d7c81065dc86a9a99ec061"
+    },
+    "validation": {
+      "samples": 1600,
+      "file": "validation.npz",
+      "sha256": "969a33ba2a3c9fc2d4a80a29b94b97b762cd5a2f746696dc5dcbb506bfb7d057"
+    },
+    "test": {
+      "samples": 1600,
+      "file": "test.npz",
+      "sha256": "62543e22e78f2a64a3c2b2892d5aa0fd5aed23aab6bb6b96098900872517419d"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "valid": true,
+  "splits": {
+    "train": {
+      "images_checked": 81,
+      "conditions": 27
+    },
+    "validation": {
+      "images_checked": 27,
+      "conditions": 27
+    },
+    "test": {
+      "images_checked": 27,
+      "conditions": 27
+    }
+  },
+  "errors": [],
+  "unique_images": 135,
+  "unique_seeds": 135
+}

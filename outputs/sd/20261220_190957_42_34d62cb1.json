@@ -1,0 +1,21 @@
+{
+  "mode": "Stable Diffusion 基礎模型（一般物件）",
+  "original_prompt": "桌上有一個白色咖啡杯",
+  "model_prompt": "A white ceramic coffee mug on a wooden table, soft daylight, realistic product photography, no text",
+  "seed": 42,
+  "sampling_steps": 30,
+  "guidance_scale": 7.5,
+  "native_size": [
+    512,
+    512
+  ],
+  "base_model": {
+    "repo_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "local_dir": "sd15"
+  },
+  "device": "cuda",
+  "elapsed_seconds": 26.109,
+  "torch_version": "2.7.1+cu128",
+  "image": "20261220_190957_42_34d62cb1.png"
+}

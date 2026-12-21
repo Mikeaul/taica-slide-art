@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "description": "Original procedural vector programs for closed-vocabulary icons",
+  "subjects": [
+    "杯子",
+    "書本",
+    "盆栽",
+    "電腦",
+    "手機",
+    "燈泡",
+    "鉛筆",
+    "相機",
+    "雨傘",
+    "禮物",
+    "時鐘",
+    "信封",
+    "音符",
+    "愛心",
+    "地球",
+    "雲朵",
+    "火箭",
+    "背包",
+    "齒輪",
+    "放大鏡"
+  ],
+  "primitive_types": [
+    "pad",
+    "rect",
+    "roundrect",
+    "ellipse",
+    "line",
+    "triangle",
+    "quad"
+  ],
+  "color_roles": [
+    "none",
+    "primary",
+    "light",
+    "dark",
+    "white",
+    "accent",
+    "green"
+  ],
+  "base_seed": 84000000,
+  "samples_per_subject": {
+    "train": 400,
+    "validation": 80,
+    "test": 80
+  },
+  "splits": {
+    "train": {
+      "samples": 8000,
+      "file": "train.npz",
+      "sha256": "7290a0079781c71c7422140219ddd77fbd53496a4ca25f114a6b1919a381a0fe"
+    },
+    "validation": {
+      "samples": 1600,
+      "file": "validation.npz",
+      "sha256": "8bf274c8d56424945c4e83b1d50b12cbfbe20924f03ea213306d8ce7fa8850f6"
+    },
+    "test": {
+      "samples": 1600,
+      "file": "test.npz",
+      "sha256": "d79cefe3cffc32714aae94a157df71adad2c6e0ae165c6a743fdcfb81a10b1fc"
+    }
+  },
+  "limitation": "Split variations use the same hand-authored object programs; they are not novel object classes."
+}

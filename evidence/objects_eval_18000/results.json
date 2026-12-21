@@ -1,0 +1,83 @@
+{
+  "checkpoint": "models\\scratch\\objects\\checkpoint-018000.pt",
+  "training_step": 18000,
+  "device": "cuda",
+  "sampling_steps": 50,
+  "guidance_scale": 1.0,
+  "elapsed_seconds": 5.6,
+  "human_quality_assessment": "待人工檢查主色、物件或形狀與留白；不能只依 loss 判定。",
+  "results": [
+    {
+      "prompt": "藍色 杯子 右側留白",
+      "seed": 11,
+      "image": "condition1_seed11.png",
+      "elapsed_seconds": 1.682
+    },
+    {
+      "prompt": "藍色 杯子 右側留白",
+      "seed": 21,
+      "image": "condition1_seed21.png",
+      "elapsed_seconds": 0.35
+    },
+    {
+      "prompt": "藍色 杯子 右側留白",
+      "seed": 31,
+      "image": "condition1_seed31.png",
+      "elapsed_seconds": 0.364
+    },
+    {
+      "prompt": "綠色 書本 左側留白",
+      "seed": 11,
+      "image": "condition2_seed11.png",
+      "elapsed_seconds": 0.355
+    },
+    {
+      "prompt": "綠色 書本 左側留白",
+      "seed": 21,
+      "image": "condition2_seed21.png",
+      "elapsed_seconds": 0.347
+    },
+    {
+      "prompt": "綠色 書本 左側留白",
+      "seed": 31,
+      "image": "condition2_seed31.png",
+      "elapsed_seconds": 0.351
+    },
+    {
+      "prompt": "橘色 盆栽 均衡分布",
+      "seed": 11,
+      "image": "condition3_seed11.png",
+      "elapsed_seconds": 0.365
+    },
+    {
+      "prompt": "橘色 盆栽 均衡分布",
+      "seed": 21,
+      "image": "condition3_seed21.png",
+      "elapsed_seconds": 0.352
+    },
+    {
+      "prompt": "橘色 盆栽 均衡分布",
+      "seed": 31,
+      "image": "condition3_seed31.png",
+      "elapsed_seconds": 0.357
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 11,
+      "image": "condition4_seed11.png",
+      "elapsed_seconds": 0.348
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 21,
+      "image": "condition4_seed21.png",
+      "elapsed_seconds": 0.354
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 31,
+      "image": "condition4_seed31.png",
+      "elapsed_seconds": 0.353
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "hf_offline": true,
+  "external_dns_resolved": false,
+  "dns_check": "gaierror",
+  "translation": "Blue Ocean and Sea Turtle, white on the right.",
+  "scratch_image": "outputs/scratch/20261220_180956_42_c6da95a9_64.png",
+  "scratch_metadata": "outputs/scratch/20261220_180956_42_c6da95a9.json",
+  "lora_image": "outputs/sd/20261220_181001_42_40c64a66.png",
+  "lora_metadata": "outputs/sd/20261220_181001_42_40c64a66.json",
+  "interpretation": "本機模型載入及生成測試；DNS 未解析時可作為受限網路環境的補充證據。"
+}

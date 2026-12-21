@@ -1,0 +1,204 @@
+{
+  "method": "以每張生成圖的平均 RGB，選擇最接近的訓練資料色彩原型；只量測主色，不評估圖形或留白。",
+  "prototypes": {
+    "藍色": [
+      57.65,
+      112.6,
+      177.89
+    ],
+    "綠色": [
+      48.59,
+      142.11,
+      111.16
+    ],
+    "橘色": [
+      202.98,
+      116.68,
+      59.66
+    ]
+  },
+  "matches": 15,
+  "total": 15,
+  "results": [
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 11,
+      "image": "condition1_seed11.png",
+      "mean_rgb": [
+        65.96,
+        109.37,
+        176.72
+      ],
+      "detected_color": "藍色",
+      "matches": true
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 21,
+      "image": "condition1_seed21.png",
+      "mean_rgb": [
+        52.54,
+        101.13,
+        174.51
+      ],
+      "detected_color": "藍色",
+      "matches": true
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 31,
+      "image": "condition1_seed31.png",
+      "mean_rgb": [
+        60.58,
+        112.43,
+        161.9
+      ],
+      "detected_color": "藍色",
+      "matches": true
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 41,
+      "image": "condition1_seed41.png",
+      "mean_rgb": [
+        61.53,
+        105.72,
+        178.41
+      ],
+      "detected_color": "藍色",
+      "matches": true
+    },
+    {
+      "prompt": "藍色 圓形 右側留白",
+      "seed": 51,
+      "image": "condition1_seed51.png",
+      "mean_rgb": [
+        74.06,
+        111.56,
+        184.59
+      ],
+      "detected_color": "藍色",
+      "matches": true
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 11,
+      "image": "condition2_seed11.png",
+      "mean_rgb": [
+        58.71,
+        147.07,
+        110.7
+      ],
+      "detected_color": "綠色",
+      "matches": true
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 21,
+      "image": "condition2_seed21.png",
+      "mean_rgb": [
+        45.54,
+        139.31,
+        109.6
+      ],
+      "detected_color": "綠色",
+      "matches": true
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 31,
+      "image": "condition2_seed31.png",
+      "mean_rgb": [
+        54.66,
+        147.3,
+        100.85
+      ],
+      "detected_color": "綠色",
+      "matches": true
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 41,
+      "image": "condition2_seed41.png",
+      "mean_rgb": [
+        53.26,
+        143.34,
+        113.09
+      ],
+      "detected_color": "綠色",
+      "matches": true
+    },
+    {
+      "prompt": "綠色 三角形 左側留白",
+      "seed": 51,
+      "image": "condition2_seed51.png",
+      "mean_rgb": [
+        64.79,
+        149.57,
+        119.46
+      ],
+      "detected_color": "綠色",
+      "matches": true
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 11,
+      "image": "condition3_seed11.png",
+      "mean_rgb": [
+        199.83,
+        113.33,
+        47.1
+      ],
+      "detected_color": "橘色",
+      "matches": true
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 21,
+      "image": "condition3_seed21.png",
+      "mean_rgb": [
+        190.23,
+        105.64,
+        45.3
+      ],
+      "detected_color": "橘色",
+      "matches": true
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 31,
+      "image": "condition3_seed31.png",
+      "mean_rgb": [
+        195.57,
+        113.47,
+        37.47
+      ],
+      "detected_color": "橘色",
+      "matches": true
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 41,
+      "image": "condition3_seed41.png",
+      "mean_rgb": [
+        195.8,
+        109.81,
+        48.57
+      ],
+      "detected_color": "橘色",
+      "matches": true
+    },
+    {
+      "prompt": "橘色 線條 均衡分布",
+      "seed": 51,
+      "image": "condition3_seed51.png",
+      "mean_rgb": [
+        204.89,
+        116.13,
+        55.87
+      ],
+      "detected_color": "橘色",
+      "matches": true
+    }
+  ]
+}

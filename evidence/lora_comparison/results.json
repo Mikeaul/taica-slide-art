@@ -1,0 +1,50 @@
+{
+  "results": [
+    {
+      "prompt": "A clean blue slide backdrop with circles and empty space on the right, no text",
+      "seed": 42,
+      "sampling_steps": 25,
+      "guidance_scale": 7.5,
+      "base_image": "1_base.png",
+      "lora_image": "1_lora.png",
+      "base_output": "outputs/sd/20261220_180131_42_d2ecaf3e.png",
+      "lora_output": "outputs/sd/20261220_180137_42_5a1882a7.png",
+      "base_metadata": "outputs/sd/20261220_180131_42_d2ecaf3e.json",
+      "lora_metadata": "outputs/sd/20261220_180137_42_5a1882a7.json",
+      "mean_absolute_pixel_difference": 50.429,
+      "base_elapsed_seconds": 12.254,
+      "lora_elapsed_seconds": 5.515
+    },
+    {
+      "prompt": "A simple green poster with triangles and open space on the left, no lettering",
+      "seed": 42,
+      "sampling_steps": 25,
+      "guidance_scale": 7.5,
+      "base_image": "2_base.png",
+      "lora_image": "2_lora.png",
+      "base_output": "outputs/sd/20261220_180142_42_91ad38b0.png",
+      "lora_output": "outputs/sd/20261220_180147_42_4e735bea.png",
+      "base_metadata": "outputs/sd/20261220_180142_42_91ad38b0.json",
+      "lora_metadata": "outputs/sd/20261220_180147_42_4e735bea.json",
+      "mean_absolute_pixel_difference": 40.758,
+      "base_elapsed_seconds": 5.108,
+      "lora_elapsed_seconds": 5.422
+    },
+    {
+      "prompt": "An orange geometric presentation background with lines and a balanced layout, no words",
+      "seed": 42,
+      "sampling_steps": 25,
+      "guidance_scale": 7.5,
+      "base_image": "3_base.png",
+      "lora_image": "3_lora.png",
+      "base_output": "outputs/sd/20261220_180153_42_ce057e64.png",
+      "lora_output": "outputs/sd/20261220_180158_42_970094e7.png",
+      "base_metadata": "outputs/sd/20261220_180153_42_ce057e64.json",
+      "lora_metadata": "outputs/sd/20261220_180158_42_970094e7.json",
+      "mean_absolute_pixel_difference": 63.338,
+      "base_elapsed_seconds": 5.092,
+      "lora_elapsed_seconds": 5.518
+    }
+  ],
+  "interpretation": "像素差只表示輸出不同，是否改善風格及主題仍需人工判斷。"
+}
