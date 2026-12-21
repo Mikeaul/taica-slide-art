@@ -16,6 +16,7 @@ target = root / 'output' / '期末專案' / 'TAICA_簡報靈感圖.pdf'
 cache = root / '.cache' / 'final-project' / 'slides'
 cache.mkdir(parents=True, exist_ok=True)
 demo_url = 'https://youtu.be/HG7bKUSzLaE'
+repo_url = 'https://github.com/Mikeaul/taica-slide-art'
 if target.exists() and not args.replace:
     raise FileExistsError(f'Refusing to overwrite: {target}')
 
@@ -37,20 +38,22 @@ for index, source in enumerate(slides, 1):
         page.convert('RGBA').resize((1280,720),Image.Resampling.LANCZOS).save(cache / f'slide-{index:02d}.png')
     doc.drawImage(ImageReader(str(source)), 0, 0, width=960, height=540)
     if index == 1:
-        # Keep the cover link selectable and clickable in the exported PDF.
-        label = 'YouTube Demo    ' + demo_url
-        x, y = 62.7, 96.5
+        # Replace the raster links with selectable text and distinct click targets.
+        x, url_x = 62.7, 198
         doc.saveState()
         doc.setFillColor(HexColor('#F7F9FC'))
-        doc.rect(55, 78, 456, 42, fill=1, stroke=0)
+        doc.rect(55, 36, 530, 86, fill=1, stroke=0)
         doc.setFont('Helvetica-Bold', 16)
-        doc.setFillColor(HexColor('#1669A6'))
-        doc.drawString(x, y, label)
-        end = x + doc.stringWidth(label, 'Helvetica-Bold', 16)
         doc.setStrokeColor(HexColor('#1669A6'))
         doc.setLineWidth(0.85)
-        doc.line(x, y - 2.4, end, y - 2.4)
-        doc.linkURL(demo_url, (x - 4, y - 6, end + 4, y + 18), relative=0, thickness=0)
+        for label, url, y in [('YouTube Demo', demo_url, 96.5), ('GitHub', repo_url, 55.25)]:
+            doc.setFillColor(HexColor('#244764'))
+            doc.drawString(x, y, label)
+            doc.setFillColor(HexColor('#1669A6'))
+            doc.drawString(url_x, y, url)
+            end = url_x + doc.stringWidth(url, 'Helvetica-Bold', 16)
+            doc.line(url_x, y - 2.4, end, y - 2.4)
+            doc.linkURL(url, (x - 4, y - 6, end + 4, y + 18), relative=0, thickness=0)
         doc.restoreState()
     doc.showPage()
 doc.save()

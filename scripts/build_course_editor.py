@@ -16,7 +16,10 @@ for i in range(1,14):
     picture = base64.b64encode((args.slides/f'slide-{i}.png').read_bytes()).decode()
     overlay = ''
     if i == 1:
-        overlay = '<a id="video" hidden target="_blank" rel="noopener"></a>'
+        overlay = """<div id="links">
+        <a id="video" hidden target="_blank" rel="noopener"><b>YouTube Demo</b><span id="video-url"></span></a>
+        <a id="repo" href="https://github.com/Mikeaul/taica-slide-art" target="_blank" rel="noopener"><b>GitHub</b><span>https://github.com/Mikeaul/taica-slide-art</span></a>
+        </div>"""
     if i == 12:
         overlay = '<div id="personal" hidden><h2>設計心得</h2><div id="quote"></div></div>'
     parts.append(f'<section id="s{i}" class="slide"><img src="data:image/png;base64,{picture}" alt="簡報第 {i} 頁">{overlay}</section>')
@@ -47,7 +50,11 @@ article{display:flex;flex-direction:column;gap:20px;min-width:0}
 #personal{position:absolute;left:62.6%;right:5.25%;top:23.5%;height:65.5%;padding:1.38cqw 1cqw 0 1.55cqw;background:#fafbfd;line-height:1.48}
 #personal h2{font-size:2.05cqw;font-weight:700;color:#168b80;margin:0 0 1.8cqw}
 #quote{font-size:1.81cqw;line-height:1.46;white-space:pre-wrap;overflow-wrap:anywhere}
-#video{position:absolute;left:5.8%;top:78%;width:49%;height:8%;padding:.65cqw .75cqw;background:#f7f9fc;color:#1669a6;font-weight:bold;font-family:Arial,sans-serif;font-size:1.67cqw;line-height:1.4;overflow-wrap:anywhere}
+#links{position:absolute;left:5.8%;top:78%;width:55%;height:15%;padding:.65cqw .75cqw;background:#f7f9fc;font:bold 1.667cqw/1.4 Arial,sans-serif}
+#links a{display:grid;grid-template-columns:14.1cqw auto;color:#1669a6;text-decoration:none;white-space:nowrap;width:max-content}
+#links b{color:#244764}
+#links span{text-decoration:underline}
+#repo{margin-top:1.96cqw}
 @media screen and (max-width:900px){main{grid-template-columns:1fr;padding:12px;gap:14px}aside{padding:18px}article{gap:14px}}
 @page{size:1280px 720px;margin:0}
 @media print{
@@ -96,7 +103,7 @@ function refresh(){
   if(!panel.hidden)while(!fits()&&font>1.45){font-=0.04;quote.style.fontSize=font+'cqw'}
   link.hidden=!url;
   link.href=url||'#';
-  link.textContent=url?'YouTube Demo　'+url:'';
+  byId('video-url').textContent=url;
   let warn=raw&&!url?'請使用 YouTube 影片的完整網址或分享連結。':!panel.hidden&&!fits()?'文字超出版面，請減少換行或縮短內容。':'';
   byId('warning').textContent=warn;
   byId('print').disabled=!!warn;

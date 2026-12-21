@@ -131,6 +131,19 @@ export async function addDemoLink({presentation}) {
   return {label:link.text.toString(),href:link.hyperlink?.uri};
 }
 
+export async function addGitHubLink({presentation}) {
+  const cover=presentation.slides.items[0];
+  if(cover.shapes.items.find(x=>x.name==='Title')?.text.toString()!=='簡報靈感圖') throw Error('Unexpected cover');
+  const uri='https://github.com/Mikeaul/taica-slide-art';
+  const label='GitHub　'+uri;
+  const link=cover.shapes.items.find(x=>x.name==='GitHub') ||
+    text(cover,'GitHub',label,74,620,700,52,'16pt','#1669A6',true);
+  link.text=label;
+  link.text.style={fontFamily:FONT,fontSize:'16pt',color:'#1669A6',bold:true,underline:true};
+  link.hyperlink={uri,isExternal:true};
+  return {label:link.text.toString(),href:link.hyperlink?.uri};
+}
+
 export async function reviseCourseDeck({presentation,input}) {
   const pages=presentation.slides.items;
   if(pages.length!==13||pages[0].shapes.items.find(x=>x.name==='Title')?.text.toString()!=='簡報靈感圖') throw Error('Unexpected presentation');
@@ -144,6 +157,7 @@ export async function reviseCourseDeck({presentation,input}) {
   author.position={left:74,top:483,width:660,height:60};
   byName('Video placeholder')?.delete();
   await addDemoLink({presentation});
+  await addGitHubLink({presentation});
   byName('Title').position={left:72,top:205,width:695,height:94};
   byName('Subtitle').position={left:74,top:310,width:680,height:67};
   for(const page of pages.slice(1,11)){
